@@ -45,20 +45,27 @@ jobs:
       - id: changesets
         uses: changesets/action@v2
         with:
-          title: "Version packages"
-          commit: "chore: version packages"
-          version: npm run version
-          publish: npm run release
-          createGithubReleases: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN || github.token }}
+          github-token: ${{ secrets.RELEASE_TOKEN || github.token }}
+          pr-title: "Version packages"
+          commit-message: "chore: version packages"
+          version-script: npm run version
+          publish-script: npm run release
+          create-github-releases: false
+          push-git-tags: false
+          push-with-git-cli: true
 
-      - name: Create the GitHub release
-        if: steps.changesets.outputs.published == 'true'
+      # Runs after every successful publish. It also catches up if the version is already on npm
+      # but its GitHub release is missing.
+      - name: Create the GitHub release with the font downloads
+        if: steps.changesets.outputs.has-changesets == 'false'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          npm run zip
           version=$(node -p "require('./packages/font/package.json').version")
+          if gh release view "v$version" > /dev/null 2>&1; then
+            echo "v$version already has a GitHub release."
+            exit 0
+          fi
+          npm run zip
           node scripts/release-notes.mjs > notes.md
           gh release create "v$version" release/*.zip --target "$GITHUB_SHA" --title "v$version" --notes-file notes.md
