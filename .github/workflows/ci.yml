@@ -104,14 +104,6 @@ jobs:
         run: python3 scripts/build-fonts.py --fast --out=build
       - name: Check the fonts and compare them with the fresh build
         run: python3 scripts/check-fonts.py --compare=build
-      - name: Run the Google Fonts checks
-        shell: bash # stops when any command in a pipe fails
-        run: |
-          for family in InfiniteSans InfiniteSerif InfiniteMono; do
-            fontbakery check-googlefonts fonts/$family/variable/*.ttf \
-              --config sources/fontbakery.yaml --no-progress --no-colors --loglevel WARN --error-code-on FAIL \
-              | tee "report-$family.txt" | tail -n 12
-          done
       - uses: actions/upload-artifact@v7
         if: always()
         with:

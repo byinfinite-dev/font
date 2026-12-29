@@ -71,7 +71,7 @@ npm test
 npm run test:integration   # installs the packages in a new Next.js app
 ```
 
-GitHub runs the same checks on every pull request, plus the Google Fonts checks.
+GitHub runs the same checks on every pull request.
 
 ## Pull requests
 
