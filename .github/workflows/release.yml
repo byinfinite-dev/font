@@ -37,7 +37,7 @@ jobs:
           node-version-file: .nvmrc
           package-manager-cache: false
       - name: Install an npm version that supports trusted publishing
-        run: npm install --global npm@11
+        run: npm install --global npm@latest
       - run: npm ci
 
       # With pending changesets this opens or updates a pull request that bumps the version and
