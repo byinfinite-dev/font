@@ -1,0 +1,12 @@
+# Recipe for the Google Fonts builder: gftools builder sources/config-InfiniteSans.yaml
+sources:
+  - InfiniteSans/InfiniteSans.designspace
+  - InfiniteSans/InfiniteSans-Italic.designspace
+familyName: "Infinite Sans"
+axisOrder:
+  - wght
+buildVariable: true
+buildStatic: false
+buildWebfont: false
+cleanUp: true
+outputDir: ../build/gf/InfiniteSans

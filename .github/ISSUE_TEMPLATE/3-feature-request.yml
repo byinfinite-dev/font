@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest an OpenType feature, a style, or an improvement to the packages.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need it for?
+      placeholder: When I set tables in Infinite Sans, I would like to ...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What have you tried instead?
+  - type: dropdown
+    id: family
+    attributes:
+      label: Family
+      multiple: true
+      options:
+        - Infinite Sans
+        - Infinite Serif
+        - Infinite Mono
+        - npm packages
+    validations:
+      required: true

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowup" format="2">
+  <advance width="1200"/>
+  <unicode hex="2191"/>
+  <outline>
+    <contour>
+      <point x="695" y="-95" type="line"/>
+      <point x="695" y="1311" type="line"/>
+      <point x="505" y="1311" type="line"/>
+      <point x="505" y="-95" type="line"/>
+    </contour>
+    <contour>
+      <point x="600" y="1463" type="line"/>
+      <point x="114" y="977" type="line"/>
+      <point x="248" y="842" type="line"/>
+      <point x="600" y="1195" type="line"/>
+      <point x="952" y="842" type="line"/>
+      <point x="1086" y="977" type="line"/>
+    </contour>
+  </outline>
+</glyph>

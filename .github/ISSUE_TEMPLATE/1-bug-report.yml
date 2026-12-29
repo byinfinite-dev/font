@@ -1,0 +1,74 @@
+name: Bug report
+description: Something looks wrong or does not work.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: family
+    attributes:
+      label: Family
+      multiple: true
+      options:
+        - Infinite Sans
+        - Infinite Serif
+        - Infinite Mono
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is affected?
+      options:
+        - Shape of a character
+        - Spacing or kerning
+        - Rendering at small sizes
+        - Installation on a computer
+        - npm package or CSS
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens?
+      description: Name the characters and styles involved. Drag images into this field.
+      placeholder: In Infinite Sans Bold Italic, the pair "Ty" is too tight at 48 px.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Sample text, CSS or a link to a small example.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The npm version, or the version shown by your font manager.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Windows 11, Chrome 148, 1920 x 1080 at 100 percent scaling
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: I tried the latest version.
+          required: true

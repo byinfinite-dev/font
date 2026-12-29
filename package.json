@@ -1,0 +1,39 @@
+{
+  "name": "infinite-fonts",
+  "private": "true",
+  "description": "Source repository for Infinite Sans, Infinite Serif and Infinite Mono.",
+  "license": "OFL-1.1",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/byinfinite-dev/font.git"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "build": "node scripts/build-packages.mjs",
+    "build:fonts": "python3 scripts/build-fonts.py",
+    "check": "npm run format:check && npm run check:text && npm run check:versions",
+    "check:text": "node scripts/check-text.mjs",
+    "check:versions": "node scripts/sync-version.mjs --check",
+    "check:fonts": "python3 scripts/check-fonts.py",
+    "check:sources": "python3 scripts/check-sources.py",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test scripts/tests/*.test.mjs",
+    "test:integration": "node scripts/test-integration.mjs",
+    "changeset": "changeset",
+    "version": "changeset version && node scripts/sync-version.mjs && python3 scripts/build-fonts.py && npm install --package-lock-only --ignore-scripts",
+    "release": "npm run build && npm test && changeset publish",
+    "zip": "node scripts/zip-release.mjs"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.31.1",
+    "prettier": "^3.10.3",
+    "@types/node": "^26.6.12"
+  }
+}

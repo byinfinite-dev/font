@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="paragraph" format="2">
+  <advance width="1200"/>
+  <unicode hex="00B6"/>
+  <outline>
+    <contour>
+      <point x="313" y="-220" type="line"/>
+      <point x="592" y="-220" type="line"/>
+      <point x="868" y="1424" type="line"/>
+      <point x="589" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="699" y="-220" type="line"/>
+      <point x="978" y="-220" type="line"/>
+      <point x="1253" y="1424" type="line"/>
+      <point x="974" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="432" y="640" type="line"/>
+      <point x="736" y="640" type="line"/>
+      <point x="868" y="1424" type="line"/>
+      <point x="563" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="567" y="1424" type="line"/>
+      <point x="372" y="1424"/>
+      <point x="185" y="1249"/>
+      <point x="149" y="1032" type="curve" smooth="yes"/>
+      <point x="113" y="815"/>
+      <point x="241" y="640"/>
+      <point x="435" y="640" type="curve"/>
+    </contour>
+    <contour>
+      <point x="552" y="1204" type="line"/>
+      <point x="1216" y="1204" type="line"/>
+      <point x="1253" y="1424" type="line"/>
+      <point x="589" y="1424" type="line"/>
+    </contour>
+  </outline>
+</glyph>

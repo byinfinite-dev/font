@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcaron" format="2">
+  <advance width="1200"/>
+  <unicode hex="0165"/>
+  <anchor x="552" y="1408" name="top"/>
+  <anchor x="552" y="0" name="bottom"/>
+  <anchor x="1008" y="1348" name="horn"/>
+  <outline>
+    <contour>
+      <point x="310" y="1332" type="line"/>
+      <point x="310" y="356" type="line" smooth="yes"/>
+      <point x="310" y="142"/>
+      <point x="495" y="0"/>
+      <point x="773" y="0" type="curve" smooth="yes"/>
+      <point x="973" y="0" type="line"/>
+      <point x="973" y="194" type="line"/>
+      <point x="803" y="194" type="line" smooth="yes"/>
+      <point x="659" y="194"/>
+      <point x="562" y="267"/>
+      <point x="562" y="376" type="curve" smooth="yes"/>
+      <point x="562" y="1332" type="line"/>
+    </contour>
+    <contour>
+      <point x="113" y="874" type="line"/>
+      <point x="973" y="874" type="line"/>
+      <point x="973" y="1068" type="line"/>
+      <point x="113" y="1068" type="line"/>
+    </contour>
+    <contour>
+      <point x="657" y="1078" type="line"/>
+      <point x="835" y="1078" type="line"/>
+      <point x="991" y="1484" type="line"/>
+      <point x="743" y="1484" type="line"/>
+    </contour>
+  </outline>
+</glyph>

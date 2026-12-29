@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA7CB" format="2">
+  <advance width="1184"/>
+  <unicode hex="A7CB"/>
+  <anchor x="592" y="1400" name="top"/>
+  <anchor x="592" y="0" name="bottom"/>
+  <anchor x="995" y="1340" name="horn"/>
+  <outline>
+    <contour>
+      <point x="563" y="165" type="line"/>
+      <point x="627" y="165" type="line"/>
+      <point x="96" y="1424" type="line"/>
+      <point x="32" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="1152" y="1424" type="line"/>
+      <point x="1088" y="1424" type="line"/>
+      <point x="557" y="165" type="line"/>
+      <point x="621" y="165" type="line"/>
+    </contour>
+    <contour>
+      <point x="592" y="316" type="curve" smooth="yes"/>
+      <point x="494" y="316"/>
+      <point x="423" y="245"/>
+      <point x="423" y="147" type="curve" smooth="yes"/>
+      <point x="423" y="49"/>
+      <point x="494" y="-22"/>
+      <point x="592" y="-22" type="curve" smooth="yes"/>
+      <point x="690" y="-22"/>
+      <point x="761" y="49"/>
+      <point x="761" y="147" type="curve" smooth="yes"/>
+      <point x="761" y="245"/>
+      <point x="690" y="316"/>
+    </contour>
+    <contour>
+      <point x="592" y="286" type="curve" smooth="yes"/>
+      <point x="655" y="286"/>
+      <point x="701" y="228"/>
+      <point x="701" y="147" type="curve" smooth="yes"/>
+      <point x="701" y="67"/>
+      <point x="655" y="8"/>
+      <point x="592" y="8" type="curve" smooth="yes"/>
+      <point x="529" y="8"/>
+      <point x="483" y="67"/>
+      <point x="483" y="147" type="curve" smooth="yes"/>
+      <point x="483" y="228"/>
+      <point x="529" y="286"/>
+    </contour>
+  </outline>
+</glyph>

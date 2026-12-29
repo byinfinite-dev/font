@@ -1,0 +1,55 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn ROM;
+languagesystem latn MOL;
+languagesystem cyrl dflt;
+languagesystem grek dflt;
+@figures = [zero one two three four five six seven eight nine];
+@superiors = [uni2070 uni00B9 uni00B2 uni00B3 uni2074 uni2075 uni2076 uni2077 uni2078 uni2079];
+@inferiors = [uni2080 uni2081 uni2082 uni2083 uni2084 uni2085 uni2086 uni2087 uni2088 uni2089];
+@numerators = [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr];
+@denominators = [zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom];
+@top_marks = [uni0300 uni0301 uni0302 uni0303 uni0304 uni0306 uni0307 uni0308 uni0309 uni030A uni030B uni030C uni030D uni030F uni0311 uni0312 uni0313 uni1DC4 uni1DC5 uni1DC6 uni1DC7 uni0358 uni0315];
+@bottom_marks = [uni0323 uni0324 uni0325 uni0326 uni0327 uni0328 uni0329 uni032D uni032E uni032F uni0330 uni0331 uni0332 uni035F uni0335 uni031B];
+@soft = [i uni0456 j uni0458 iogonek uni1ECB uni1E2D uni0268];
+@dotless = [dotlessi dotlessi dotlessj dotlessj iogonek.dotless uni1ECB.dotless uni1E2D.dotless uni0268.dotless];
+feature ccmp {
+  lookup soft_dotted {
+    sub @soft' @top_marks by @dotless;
+    sub @soft' @bottom_marks @top_marks by @dotless;
+    sub @soft' @bottom_marks @bottom_marks @top_marks by @dotless;
+  } soft_dotted;
+} ccmp;
+feature locl {
+  script latn;
+  language ROM;
+  lookup romanian {
+    sub Scedilla by uni0218;
+    sub scedilla by uni0219;
+  } romanian;
+  language MOL;
+  lookup romanian;
+} locl;
+feature sups { sub @figures by @superiors; } sups;
+feature subs { sub @figures by @inferiors; } subs;
+feature sinf { sub @figures by @inferiors; } sinf;
+feature numr { sub @figures by @numerators; } numr;
+feature dnom { sub @figures by @denominators; } dnom;
+feature frac {
+  lookup slash_to_fraction { sub slash by fraction; } slash_to_fraction;
+  lookup all_numerators { sub @figures by @numerators; } all_numerators;
+  lookup after_slash {
+    sub [fraction @denominators] @numerators' by @denominators;
+  } after_slash;
+} frac;
+feature ordn { sub [a A] by ordfeminine; sub [o O] by ordmasculine; } ordn;
+feature tnum { sub [zero one two three four five six seven eight nine] by [zero.tnum one.tnum two.tnum three.tnum four.tnum five.tnum six.tnum seven.tnum eight.tnum nine.tnum]; } tnum;
+feature zero { sub zero by zero.ss02; } zero;
+feature ss01 {
+  featureNames { name "Single-storey a"; };
+  sub a by a.ss01;
+} ss01;
+feature ss02 {
+  featureNames { name "Slashed zero"; };
+  sub zero by zero.ss02;
+} ss02;

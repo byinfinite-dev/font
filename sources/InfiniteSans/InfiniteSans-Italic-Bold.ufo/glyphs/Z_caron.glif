@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zcaron" format="2">
+  <advance width="1304"/>
+  <unicode hex="017D"/>
+  <anchor x="855" y="1740" name="top"/>
+  <anchor x="564" y="0" name="bottom"/>
+  <anchor x="1289" y="1680" name="horn"/>
+  <outline>
+    <contour>
+      <point x="-28" y="0" type="line"/>
+      <point x="1156" y="0" type="line"/>
+      <point x="1196" y="236" type="line"/>
+      <point x="403" y="236" type="line"/>
+      <point x="1339" y="1188" type="line"/>
+      <point x="1379" y="1424" type="line"/>
+      <point x="227" y="1424" type="line"/>
+      <point x="187" y="1188" type="line"/>
+      <point x="948" y="1188" type="line"/>
+      <point x="12" y="236" type="line"/>
+    </contour>
+    <contour>
+      <point x="692" y="1500" type="line"/>
+      <point x="939" y="1500" type="line"/>
+      <point x="1173" y="1772" type="line"/>
+      <point x="955" y="1772" type="line"/>
+      <point x="838" y="1636" type="line"/>
+      <point x="767" y="1772" type="line"/>
+      <point x="549" y="1772" type="line"/>
+    </contour>
+  </outline>
+</glyph>

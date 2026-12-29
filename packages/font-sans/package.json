@@ -1,0 +1,65 @@
+{
+  "name": "@byinfinite/font-sans",
+  "version": "1.0.0",
+  "description": "Infinite Sans, a clean open source sans serif for interfaces, by byInfinite.",
+  "keywords": [
+    "font",
+    "typeface",
+    "variable font",
+    "next/font",
+    "webfont",
+    "infinite",
+    "infinite sans",
+    "byinfinite"
+  ],
+  "homepage": "https://github.com/byinfinite-dev/font#readme",
+  "bugs": {
+    "url": "https://github.com/byinfinite-dev/font/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/byinfinite-dev/font.git",
+    "directory": "packages/font-sans"
+  },
+  "license": "OFL-1.1",
+  "author": "byInfinite (https://github.com/byinfinite-dev)",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/sans.js",
+  "types": "./dist/sans.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/sans.d.ts",
+      "default": "./dist/sans.js"
+    },
+    "./with-italic": {
+      "types": "./dist/sans-with-italic.d.ts",
+      "default": "./dist/sans-with-italic.js"
+    },
+    "./non-variable": {
+      "types": "./dist/sans-non-variable.d.ts",
+      "default": "./dist/sans-non-variable.js"
+    },
+    "./css": "./dist/css/sans.css",
+    "./css/*": "./dist/css/*",
+    "./fonts/*": "./dist/fonts/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE.txt"
+  ],
+  "peerDependencies": {
+    "next": ">=13.2.0"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

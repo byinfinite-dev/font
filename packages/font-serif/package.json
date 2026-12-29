@@ -1,0 +1,61 @@
+{
+  "name": "@byinfinite/font-serif",
+  "version": "1.0.0",
+  "description": "Infinite Serif, an open source serif with strong contrast for headlines, by byInfinite.",
+  "keywords": [
+    "font",
+    "typeface",
+    "variable font",
+    "next/font",
+    "webfont",
+    "infinite",
+    "infinite serif",
+    "byinfinite"
+  ],
+  "homepage": "https://github.com/byinfinite-dev/font#readme",
+  "bugs": {
+    "url": "https://github.com/byinfinite-dev/font/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/byinfinite-dev/font.git",
+    "directory": "packages/font-serif"
+  },
+  "license": "OFL-1.1",
+  "author": "byInfinite (https://github.com/byinfinite-dev)",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/serif.js",
+  "types": "./dist/serif.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/serif.d.ts",
+      "default": "./dist/serif.js"
+    },
+    "./non-variable": {
+      "types": "./dist/serif-non-variable.d.ts",
+      "default": "./dist/serif-non-variable.js"
+    },
+    "./css": "./dist/css/serif.css",
+    "./css/*": "./dist/css/*",
+    "./fonts/*": "./dist/fonts/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE.txt"
+  ],
+  "peerDependencies": {
+    "next": ">=13.2.0"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

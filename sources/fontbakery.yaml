@@ -1,0 +1,12 @@
+# These checks download data from Google's servers or compare with the google/fonts repository.
+# They would make CI depend on the network. Line height and clipping are covered by scripts/check-fonts.py.
+exclude_checks:
+  - fontdata_namecheck
+  - googlefonts/vendor_id
+  - googlefonts/axes_match
+  - googlefonts/cjk_vertical_metrics
+  - googlefonts/cjk_vertical_metrics_regressions
+  - googlefonts/metadata/includes_production_subsets
+  - googlefonts/vertical_metrics
+  - googlefonts/vertical_metrics_regressions
+  - googlefonts/production_glyphs_similarity

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniAB53" format="2">
+  <advance width="1288"/>
+  <unicode hex="AB53"/>
+  <anchor x="644" y="1040" name="top"/>
+  <anchor x="644" y="0" name="bottom"/>
+  <anchor x="1082" y="980" name="horn"/>
+  <outline>
+    <contour>
+      <point x="52" y="-404" type="line"/>
+      <point x="385" y="-404" type="line"/>
+      <point x="1224" y="1040" type="line"/>
+      <point x="891" y="1040" type="line"/>
+    </contour>
+    <contour>
+      <point x="903" y="-404" type="line"/>
+      <point x="1236" y="-404" type="line"/>
+      <point x="397" y="1040" type="line"/>
+      <point x="64" y="1040" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="InfiniteMono-Thin.ufo" name="InfiniteMono Thin" familyname="Infinite Mono" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="InfiniteMono-Regular.ufo" name="InfiniteMono Regular" familyname="Infinite Mono" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="InfiniteMono-Bold.ufo" name="InfiniteMono Bold" familyname="Infinite Mono" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="InfiniteMono-Black.ufo" name="InfiniteMono Black" familyname="Infinite Mono" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Infinite Mono" stylename="Thin" postscriptfontname="InfiniteMono-Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Mono" stylename="ExtraLight" postscriptfontname="InfiniteMono-ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Mono" stylename="Light" postscriptfontname="InfiniteMono-Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Mono" stylename="Regular" postscriptfontname="InfiniteMono-Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Mono" stylename="Medium" postscriptfontname="InfiniteMono-Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Mono" stylename="SemiBold" postscriptfontname="InfiniteMono-SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Mono" stylename="Bold" postscriptfontname="InfiniteMono-Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Mono" stylename="ExtraBold" postscriptfontname="InfiniteMono-ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Mono" stylename="Black" postscriptfontname="InfiniteMono-Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

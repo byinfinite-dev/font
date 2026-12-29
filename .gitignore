@@ -1,0 +1,15 @@
+node_modules/
+build/
+release/
+notes.md
+report-*.txt
+packages/*/dist/
+packages/*/LICENSE.txt
+*.tgz
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

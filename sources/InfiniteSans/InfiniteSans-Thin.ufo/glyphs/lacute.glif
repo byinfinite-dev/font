@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lacute" format="2">
+  <advance width="384"/>
+  <unicode hex="013A"/>
+  <anchor x="192" y="1824" name="top"/>
+  <anchor x="192" y="0" name="bottom"/>
+  <anchor x="323" y="1764" name="horn"/>
+  <outline>
+    <contour>
+      <point x="168" y="0" type="line"/>
+      <point x="216" y="0" type="line"/>
+      <point x="216" y="1484" type="line"/>
+      <point x="168" y="1484" type="line"/>
+    </contour>
+    <contour>
+      <point x="85" y="1584" type="line"/>
+      <point x="131" y="1584" type="line"/>
+      <point x="313" y="1834" type="line"/>
+      <point x="251" y="1834" type="line"/>
+    </contour>
+  </outline>
+</glyph>

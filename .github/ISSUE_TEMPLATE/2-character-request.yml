@@ -1,0 +1,31 @@
+name: Character or language request
+description: Ask for a missing character, symbol or language.
+title: "[Characters]: "
+labels: ["characters"]
+body:
+  - type: input
+    id: characters
+    attributes:
+      label: Characters
+      description: List them with their Unicode numbers if you know them.
+      placeholder: Ŧ (U+0166), ŧ (U+0167)
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language or use
+      placeholder: Northern Sami
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: References
+      description: Links or images that show good shapes. This helps a lot for scripts we do not read ourselves.
+  - type: checkboxes
+    id: native
+    attributes:
+      label: Can you help?
+      options:
+        - label: I read this language and can review drafts.

@@ -1,0 +1,12 @@
+# Recipe for the Google Fonts builder: gftools builder sources/config-InfiniteMono.yaml
+sources:
+  - InfiniteMono/InfiniteMono.designspace
+  - InfiniteMono/InfiniteMono-Italic.designspace
+familyName: "Infinite Mono"
+axisOrder:
+  - wght
+buildVariable: true
+buildStatic: false
+buildWebfont: false
+cleanUp: true
+outputDir: ../build/gf/InfiniteMono

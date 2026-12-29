@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="paragraph" format="2">
+  <advance width="1156"/>
+  <unicode hex="00B6"/>
+  <outline>
+    <contour>
+      <point x="720" y="-220" type="line"/>
+      <point x="764" y="-220" type="line"/>
+      <point x="764" y="1424" type="line"/>
+      <point x="720" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="984" y="-220" type="line"/>
+      <point x="1028" y="-220" type="line"/>
+      <point x="1028" y="1424" type="line"/>
+      <point x="984" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="480" y="640" type="line"/>
+      <point x="764" y="640" type="line"/>
+      <point x="764" y="1424" type="line"/>
+      <point x="480" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="484" y="1424" type="line"/>
+      <point x="265" y="1424"/>
+      <point x="88" y="1249"/>
+      <point x="88" y="1032" type="curve" smooth="yes"/>
+      <point x="88" y="815"/>
+      <point x="265" y="640"/>
+      <point x="484" y="640" type="curve"/>
+    </contour>
+    <contour>
+      <point x="720" y="1384" type="line"/>
+      <point x="1028" y="1384" type="line"/>
+      <point x="1028" y="1424" type="line"/>
+      <point x="720" y="1424" type="line"/>
+    </contour>
+  </outline>
+</glyph>

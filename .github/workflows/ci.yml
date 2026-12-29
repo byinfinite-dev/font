@@ -1,0 +1,132 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+
+  changeset:
+    name: Changeset
+    if: github.event_name == 'pull_request' && !startsWith(github.head_ref, 'changeset-release/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Require a changeset when fonts or packages change
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if git diff --name-only "$BASE"...HEAD | grep -qE '^(fonts|packages|sources)/'; then
+            npx changeset status --since="$BASE"
+          else
+            echo "No font or package changes, so no changeset is needed."
+          fi
+
+  packages:
+    name: Packages (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - name: Show package contents
+        run: npm pack --workspaces --dry-run
+
+  integration:
+    name: Next.js ${{ matrix.next }}
+    needs: packages
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        next: [15, latest]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run test:integration
+        env:
+          NEXT_VERSION: ${{ matrix.next }}
+
+  fonts:
+    name: Fonts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check the UFO sources
+        run: python3 scripts/check-sources.py
+      - name: Build the variable fonts from source
+        run: python3 scripts/build-fonts.py --fast --out=build
+      - name: Check the fonts and compare them with the fresh build
+        run: python3 scripts/check-fonts.py --compare=build
+      - name: Run the Google Fonts checks
+        shell: bash # stops when any command in a pipe fails
+        run: |
+          for family in InfiniteSans InfiniteSerif InfiniteMono; do
+            fontbakery check-googlefonts fonts/$family/variable/*.ttf \
+              --config sources/fontbakery.yaml --no-progress --no-colors --loglevel WARN --error-code-on FAIL \
+              | tee "report-$family.txt" | tail -n 12
+          done
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: fonts-${{ github.sha }}
+          path: |
+            build
+            report-*.txt
+          retention-days: 14
+
+  passed:
+    name: All checks passed
+    if: always()
+    needs: [lint, changeset, packages, integration, fonts]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if any job failed
+        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: exit 1

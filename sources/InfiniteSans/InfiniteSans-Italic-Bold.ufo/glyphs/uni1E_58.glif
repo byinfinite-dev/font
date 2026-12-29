@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E58" format="2">
+  <advance width="1280"/>
+  <unicode hex="1E58"/>
+  <anchor x="843" y="1740" name="top"/>
+  <anchor x="552" y="0" name="bottom"/>
+  <anchor x="1269" y="1680" name="horn"/>
+  <outline>
+    <contour>
+      <point x="130" y="562" type="line"/>
+      <point x="764" y="562" type="line" smooth="yes"/>
+      <point x="1044" y="562"/>
+      <point x="1277" y="743"/>
+      <point x="1319" y="993" type="curve" smooth="yes"/>
+      <point x="1360" y="1243"/>
+      <point x="1188" y="1424"/>
+      <point x="908" y="1424" type="curve" smooth="yes"/>
+      <point x="275" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="541" y="1197" type="line"/>
+      <point x="844" y="1197" type="line" smooth="yes"/>
+      <point x="965" y="1197"/>
+      <point x="1035" y="1114"/>
+      <point x="1015" y="993" type="curve" smooth="yes"/>
+      <point x="994" y="873"/>
+      <point x="897" y="789"/>
+      <point x="776" y="789" type="curve" smooth="yes"/>
+      <point x="472" y="789" type="line"/>
+    </contour>
+    <contour>
+      <point x="36" y="0" type="line"/>
+      <point x="340" y="0" type="line"/>
+      <point x="483" y="854" type="line"/>
+      <point x="179" y="854" type="line"/>
+    </contour>
+    <contour>
+      <point x="840" y="0" type="line"/>
+      <point x="1176" y="0" type="line"/>
+      <point x="965" y="676" type="line"/>
+      <point x="629" y="676" type="line"/>
+    </contour>
+    <contour>
+      <point x="833" y="1840" type="curve" smooth="yes"/>
+      <point x="745" y="1840"/>
+      <point x="673" y="1768"/>
+      <point x="673" y="1680" type="curve" smooth="yes"/>
+      <point x="673" y="1592"/>
+      <point x="745" y="1520"/>
+      <point x="833" y="1520" type="curve" smooth="yes"/>
+      <point x="922" y="1520"/>
+      <point x="993" y="1592"/>
+      <point x="993" y="1680" type="curve" smooth="yes"/>
+      <point x="993" y="1768"/>
+      <point x="922" y="1840"/>
+    </contour>
+  </outline>
+</glyph>

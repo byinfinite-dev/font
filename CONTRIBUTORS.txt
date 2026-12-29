@@ -1,0 +1,5 @@
+# People who contributed to the Infinite type family. Add yourself in your first pull request.
+# Name (link)
+
+byInfinite (https://github.com/byinfinite-dev)
+builtbyjonas (https://github.com/builtbyjonas)

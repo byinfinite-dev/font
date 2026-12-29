@@ -1,0 +1,33 @@
+name: Pull request
+
+on:
+  pull_request_target:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+# This workflow has write access, so it never checks out or runs code from the pull request.
+jobs:
+  title:
+    name: Title
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the title format
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          pattern='^(feat|fix|docs|chore|ci|build|test|refactor|perf|revert|deps)(\((sans|serif|mono|packages|sources|deps|deps-dev|repo)\))?!?: .+'
+          if [[ ! "$TITLE" =~ $pattern ]] && [[ "$TITLE" != "Version packages"* ]]; then
+            echo "::error::Use a title like 'feat(mono): add box drawing characters'. See CONTRIBUTING.md."
+            exit 1
+          fi
+
+  label:
+    name: Label
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/labeler@v6
+        with:
+          sync-labels: true

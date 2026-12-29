@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="InfiniteSerif-Thin.ufo" name="InfiniteSerif Thin" familyname="Infinite Serif" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="InfiniteSerif-Regular.ufo" name="InfiniteSerif Regular" familyname="Infinite Serif" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="InfiniteSerif-Bold.ufo" name="InfiniteSerif Bold" familyname="Infinite Serif" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="InfiniteSerif-Black.ufo" name="InfiniteSerif Black" familyname="Infinite Serif" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Infinite Serif" stylename="Thin" postscriptfontname="InfiniteSerif-Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Serif" stylename="ExtraLight" postscriptfontname="InfiniteSerif-ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Serif" stylename="Light" postscriptfontname="InfiniteSerif-Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Serif" stylename="Regular" postscriptfontname="InfiniteSerif-Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Serif" stylename="Medium" postscriptfontname="InfiniteSerif-Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Serif" stylename="SemiBold" postscriptfontname="InfiniteSerif-SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Serif" stylename="Bold" postscriptfontname="InfiniteSerif-Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Serif" stylename="ExtraBold" postscriptfontname="InfiniteSerif-ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Serif" stylename="Black" postscriptfontname="InfiniteSerif-Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

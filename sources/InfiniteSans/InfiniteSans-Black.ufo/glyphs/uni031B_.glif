@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni031B" format="2">
+  <unicode hex="031B"/>
+  <anchor x="-320" y="1024" name="_horn"/>
+  <outline>
+    <contour>
+      <point x="-408" y="929" type="line"/>
+      <point x="-241" y="929"/>
+      <point x="-144" y="1114"/>
+      <point x="-144" y="1260" type="curve"/>
+      <point x="-353" y="1260" type="line"/>
+      <point x="-353" y="1180"/>
+      <point x="-338" y="1119"/>
+      <point x="-408" y="1119" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron" format="2">
+  <advance width="1200"/>
+  <unicode hex="013E"/>
+  <anchor x="504" y="1824" name="top"/>
+  <anchor x="504" y="0" name="bottom"/>
+  <anchor x="1008" y="1764" name="horn"/>
+  <outline>
+    <contour>
+      <point x="232" y="1484" type="line"/>
+      <point x="232" y="416" type="line" smooth="yes"/>
+      <point x="232" y="166"/>
+      <point x="398" y="0"/>
+      <point x="648" y="0" type="curve" smooth="yes"/>
+      <point x="980" y="0" type="line"/>
+      <point x="980" y="237" type="line"/>
+      <point x="686" y="237" type="line" smooth="yes"/>
+      <point x="606" y="237"/>
+      <point x="552" y="318"/>
+      <point x="552" y="440" type="curve" smooth="yes"/>
+      <point x="552" y="1484" type="line"/>
+    </contour>
+    <contour>
+      <point x="8" y="1250" type="line"/>
+      <point x="392" y="1250" type="line"/>
+      <point x="392" y="1484" type="line"/>
+      <point x="8" y="1484" type="line"/>
+    </contour>
+    <contour>
+      <point x="955" y="973" type="line"/>
+      <point x="1178" y="973" type="line"/>
+      <point x="1357" y="1424" type="line"/>
+      <point x="1048" y="1424" type="line"/>
+    </contour>
+  </outline>
+</glyph>

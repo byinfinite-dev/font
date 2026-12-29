@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fraction" format="2">
+  <advance width="848"/>
+  <unicode hex="2044"/>
+  <outline>
+    <contour>
+      <point x="24" y="-236" type="line"/>
+      <point x="334" y="-236" type="line"/>
+      <point x="824" y="1544" type="line"/>
+      <point x="514" y="1544" type="line"/>
+    </contour>
+  </outline>
+</glyph>

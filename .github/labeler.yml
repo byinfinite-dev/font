@@ -1,0 +1,21 @@
+sans:
+  - changed-files:
+      - any-glob-to-any-file: ["fonts/InfiniteSans/**", "packages/font-sans/**"]
+serif:
+  - changed-files:
+      - any-glob-to-any-file: ["fonts/InfiniteSerif/**", "packages/font-serif/**"]
+mono:
+  - changed-files:
+      - any-glob-to-any-file: ["fonts/InfiniteMono/**", "packages/font-mono/**"]
+sources:
+  - changed-files:
+      - any-glob-to-any-file: "sources/**"
+packages:
+  - changed-files:
+      - any-glob-to-any-file: ["packages/**", "scripts/**"]
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ["**/*.md", "documentation/**"]
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ".github/**"

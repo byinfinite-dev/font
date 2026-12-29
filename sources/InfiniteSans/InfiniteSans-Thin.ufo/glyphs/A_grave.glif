@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Agrave" format="2">
+  <advance width="1296"/>
+  <unicode hex="00C0"/>
+  <anchor x="648" y="1740" name="top"/>
+  <anchor x="648" y="0" name="bottom"/>
+  <anchor x="1089" y="1680" name="horn"/>
+  <outline>
+    <contour>
+      <point x="32" y="0" type="line"/>
+      <point x="88" y="0" type="line"/>
+      <point x="648" y="1355" type="line"/>
+      <point x="1208" y="0" type="line"/>
+      <point x="1264" y="0" type="line"/>
+      <point x="676" y="1424" type="line"/>
+      <point x="620" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="208" y="363" type="line"/>
+      <point x="1088" y="363" type="line"/>
+      <point x="1088" y="408" type="line"/>
+      <point x="208" y="408" type="line"/>
+    </contour>
+    <contour>
+      <point x="589" y="1774" type="line"/>
+      <point x="527" y="1774" type="line"/>
+      <point x="709" y="1524" type="line"/>
+      <point x="755" y="1524" type="line"/>
+    </contour>
+  </outline>
+</glyph>

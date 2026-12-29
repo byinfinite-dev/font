@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2077" format="2">
+  <advance width="1200"/>
+  <unicode hex="2077"/>
+  <outline>
+    <contour>
+      <point x="513" y="1392" type="line"/>
+      <point x="1003" y="1392" type="line"/>
+      <point x="485" y="578" type="line"/>
+      <point x="531" y="578" type="line"/>
+      <point x="1051" y="1393" type="line"/>
+      <point x="1058" y="1432" type="line"/>
+      <point x="520" y="1432" type="line"/>
+    </contour>
+  </outline>
+</glyph>

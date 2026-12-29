@@ -1,0 +1,11 @@
+# Recipe for the Google Fonts builder: gftools builder sources/config-InfiniteSerif.yaml
+sources:
+  - InfiniteSerif/InfiniteSerif.designspace
+familyName: "Infinite Serif"
+axisOrder:
+  - wght
+buildVariable: true
+buildStatic: false
+buildWebfont: false
+cleanUp: true
+outputDir: ../build/gf/InfiniteSerif

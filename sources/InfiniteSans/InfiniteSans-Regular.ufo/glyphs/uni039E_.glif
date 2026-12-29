@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni039E" format="2">
+  <advance width="1188"/>
+  <unicode hex="039E"/>
+  <anchor x="594" y="1400" name="top"/>
+  <anchor x="594" y="0" name="bottom"/>
+  <anchor x="998" y="1340" name="horn"/>
+  <outline>
+    <contour>
+      <point x="96" y="0" type="line"/>
+      <point x="1092" y="0" type="line"/>
+      <point x="1092" y="160" type="line"/>
+      <point x="96" y="160" type="line"/>
+    </contour>
+    <contour>
+      <point x="180" y="657" type="line"/>
+      <point x="1008" y="657" type="line"/>
+      <point x="1008" y="810" type="line"/>
+      <point x="180" y="810" type="line"/>
+    </contour>
+    <contour>
+      <point x="112" y="1264" type="line"/>
+      <point x="1076" y="1264" type="line"/>
+      <point x="1076" y="1424" type="line"/>
+      <point x="112" y="1424" type="line"/>
+    </contour>
+  </outline>
+</glyph>

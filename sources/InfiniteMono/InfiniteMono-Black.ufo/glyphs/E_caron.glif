@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecaron" format="2">
+  <advance width="1200"/>
+  <unicode hex="011A"/>
+  <anchor x="624" y="1740" name="top"/>
+  <anchor x="624" y="0" name="bottom"/>
+  <anchor x="1008" y="1680" name="horn"/>
+  <outline>
+    <contour>
+      <point x="133" y="0" type="line"/>
+      <point x="1131" y="0" type="line"/>
+      <point x="1131" y="264" type="line"/>
+      <point x="470" y="264" type="line"/>
+      <point x="470" y="607" type="line"/>
+      <point x="1097" y="607" type="line"/>
+      <point x="1097" y="860" type="line"/>
+      <point x="470" y="860" type="line"/>
+      <point x="470" y="1160" type="line"/>
+      <point x="1124" y="1160" type="line"/>
+      <point x="1124" y="1424" type="line"/>
+      <point x="133" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="492" y="1488" type="line"/>
+      <point x="756" y="1488" type="line"/>
+      <point x="974" y="1768" type="line"/>
+      <point x="731" y="1768" type="line"/>
+      <point x="624" y="1630" type="line"/>
+      <point x="517" y="1768" type="line"/>
+      <point x="274" y="1768" type="line"/>
+    </contour>
+  </outline>
+</glyph>

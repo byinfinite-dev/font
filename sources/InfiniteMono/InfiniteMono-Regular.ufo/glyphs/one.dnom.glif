@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.dnom" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="514" y="0" type="line"/>
+      <point x="652" y="0" type="line"/>
+      <point x="652" y="826" type="line"/>
+      <point x="522" y="826" type="line"/>
+      <point x="327" y="690" type="line"/>
+      <point x="327" y="550" type="line"/>
+      <point x="514" y="673" type="line"/>
+    </contour>
+  </outline>
+</glyph>

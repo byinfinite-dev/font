@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="InfiniteSans-Thin.ufo" name="InfiniteSans Thin" familyname="Infinite Sans" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="InfiniteSans-Regular.ufo" name="InfiniteSans Regular" familyname="Infinite Sans" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="InfiniteSans-Bold.ufo" name="InfiniteSans Bold" familyname="Infinite Sans" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="InfiniteSans-Black.ufo" name="InfiniteSans Black" familyname="Infinite Sans" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Infinite Sans" stylename="Thin" postscriptfontname="InfiniteSans-Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Sans" stylename="ExtraLight" postscriptfontname="InfiniteSans-ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Sans" stylename="Light" postscriptfontname="InfiniteSans-Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Sans" stylename="Regular" postscriptfontname="InfiniteSans-Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Sans" stylename="Medium" postscriptfontname="InfiniteSans-Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Sans" stylename="SemiBold" postscriptfontname="InfiniteSans-SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Sans" stylename="Bold" postscriptfontname="InfiniteSans-Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Sans" stylename="ExtraBold" postscriptfontname="InfiniteSans-ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance familyname="Infinite Sans" stylename="Black" postscriptfontname="InfiniteSans-Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

@@ -1,0 +1,91 @@
+{
+  "name": "@byinfinite/font",
+  "version": "1.0.0",
+  "description": "Infinite Sans, Infinite Serif and Infinite Mono, the open source type family by byInfinite.",
+  "keywords": [
+    "font",
+    "typeface",
+    "variable font",
+    "next/font",
+    "webfont",
+    "infinite",
+    "infinite sans",
+    "infinite serif",
+    "infinite mono",
+    "byinfinite"
+  ],
+  "homepage": "https://github.com/byinfinite-dev/font#readme",
+  "bugs": {
+    "url": "https://github.com/byinfinite-dev/font/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/byinfinite-dev/font.git",
+    "directory": "packages/font"
+  },
+  "license": "OFL-1.1",
+  "author": "byInfinite (https://github.com/byinfinite-dev)",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./sans": {
+      "types": "./dist/sans.d.ts",
+      "default": "./dist/sans.js"
+    },
+    "./sans-with-italic": {
+      "types": "./dist/sans-with-italic.d.ts",
+      "default": "./dist/sans-with-italic.js"
+    },
+    "./sans-non-variable": {
+      "types": "./dist/sans-non-variable.d.ts",
+      "default": "./dist/sans-non-variable.js"
+    },
+    "./serif": {
+      "types": "./dist/serif.d.ts",
+      "default": "./dist/serif.js"
+    },
+    "./serif-non-variable": {
+      "types": "./dist/serif-non-variable.d.ts",
+      "default": "./dist/serif-non-variable.js"
+    },
+    "./mono": {
+      "types": "./dist/mono.d.ts",
+      "default": "./dist/mono.js"
+    },
+    "./mono-with-italic": {
+      "types": "./dist/mono-with-italic.d.ts",
+      "default": "./dist/mono-with-italic.js"
+    },
+    "./mono-non-variable": {
+      "types": "./dist/mono-non-variable.d.ts",
+      "default": "./dist/mono-non-variable.js"
+    },
+    "./css": "./dist/css/index.css",
+    "./css/*": "./dist/css/*",
+    "./fonts/*": "./dist/fonts/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE.txt"
+  ],
+  "peerDependencies": {
+    "next": ">=13.2.0"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

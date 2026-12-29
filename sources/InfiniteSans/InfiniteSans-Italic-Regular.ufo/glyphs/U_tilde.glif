@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Utilde" format="2">
+  <advance width="1436"/>
+  <unicode hex="0168"/>
+  <anchor x="921" y="1740" name="top"/>
+  <anchor x="630" y="0" name="bottom"/>
+  <anchor x="1400" y="1680" name="horn"/>
+  <outline>
+    <contour>
+      <point x="303" y="1424" type="line"/>
+      <point x="145" y="484" type="line" smooth="yes"/>
+      <point x="95" y="186"/>
+      <point x="293" y="-22"/>
+      <point x="627" y="-22" type="curve" smooth="yes"/>
+      <point x="961" y="-22"/>
+      <point x="1227" y="186"/>
+      <point x="1277" y="484" type="curve" smooth="yes"/>
+      <point x="1435" y="1424" type="line"/>
+      <point x="1251" y="1424" type="line"/>
+      <point x="1093" y="484" type="line" smooth="yes"/>
+      <point x="1059" y="276"/>
+      <point x="883" y="138"/>
+      <point x="653" y="138" type="curve" smooth="yes"/>
+      <point x="424" y="138"/>
+      <point x="295" y="276"/>
+      <point x="329" y="484" type="curve" smooth="yes"/>
+      <point x="487" y="1424" type="line"/>
+    </contour>
+    <contour>
+      <point x="584" y="1519" type="line"/>
+      <point x="625" y="1579"/>
+      <point x="695" y="1639"/>
+      <point x="773" y="1639" type="curve" smooth="yes"/>
+      <point x="875" y="1639"/>
+      <point x="914" y="1519"/>
+      <point x="1016" y="1519" type="curve" smooth="yes"/>
+      <point x="1094" y="1519"/>
+      <point x="1165" y="1579"/>
+      <point x="1205" y="1639" type="curve"/>
+      <point x="1228" y="1777" type="line"/>
+      <point x="1188" y="1717"/>
+      <point x="1118" y="1657"/>
+      <point x="1040" y="1657" type="curve" smooth="yes"/>
+      <point x="938" y="1657"/>
+      <point x="898" y="1777"/>
+      <point x="796" y="1777" type="curve" smooth="yes"/>
+      <point x="718" y="1777"/>
+      <point x="648" y="1717"/>
+      <point x="608" y="1657" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

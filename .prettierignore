@@ -1,0 +1,10 @@
+fonts
+sources/Infinite*
+packages/*/dist
+packages/*/CHANGELOG.md
+package-lock.json
+CODE_OF_CONDUCT.md
+LICENSE.txt
+LICENSE.txt
+build
+release

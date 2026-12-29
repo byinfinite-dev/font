@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rcaron" format="2">
+  <advance width="1200"/>
+  <unicode hex="0159"/>
+  <anchor x="624" y="1408" name="top"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="1008" y="1348" name="horn"/>
+  <outline>
+    <contour>
+      <point x="290" y="0" type="line"/>
+      <point x="542" y="0" type="line"/>
+      <point x="542" y="1068" type="line"/>
+      <point x="290" y="1068" type="line"/>
+    </contour>
+    <contour>
+      <point x="1050" y="1081" type="line"/>
+      <point x="745" y="1081"/>
+      <point x="361" y="868"/>
+      <point x="361" y="616" type="curve"/>
+      <point x="481" y="588" type="line"/>
+      <point x="481" y="788"/>
+      <point x="806" y="865"/>
+      <point x="1050" y="865" type="curve"/>
+    </contour>
+    <contour>
+      <point x="512" y="1164" type="line"/>
+      <point x="736" y="1164" type="line"/>
+      <point x="936" y="1460" type="line"/>
+      <point x="739" y="1460" type="line"/>
+      <point x="624" y="1289" type="line"/>
+      <point x="509" y="1460" type="line"/>
+      <point x="312" y="1460" type="line"/>
+    </contour>
+  </outline>
+</glyph>
