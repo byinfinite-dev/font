@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@byinfinite/font"><img alt="npm version" src="https://img.shields.io/npm/v/@byinfinite/font?color=1740ff&label=npm"></a>
-  <a href="https://github.com/byinfinite-dev/font/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/byinfinite-dev/font/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="LICENSE.txt"><img alt="License: OFL 1.1" src="https://img.shields.io/badge/license-OFL--1.1-1740ff"></a>
+<a href="https://www.npmjs.com/package/@byinfinite/font"><img alt="npm version" src="https://img.shields.io/npm/v/@byinfinite/font?style=for-the-badge&label=npm&labelColor=000&color=1740ff"></a>
+<a href="https://github.com/byinfinite-dev/font/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/byinfinite-dev/font/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=000&logo=github"></a>
+<a href="OFL.txt"><img alt="License: OFL 1.1" src="https://img.shields.io/badge/license-OFL--1.1-1740ff?style=for-the-badge&labelColor=000"></a>
 </p>
 
 Infinite is an open source type family by [byInfinite](https://github.com/byinfinite-dev). It has a sans for interfaces, a serif for headlines and a mono for code. All three share the same proportions and weights, so they mix without extra work.
