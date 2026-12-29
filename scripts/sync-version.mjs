@@ -23,7 +23,7 @@ if (process.argv.includes("--check")) {
     process.exit(1);
   }
   console.log(`Versions match: ${wanted}`);
-} else if (current !== wanted) {
+} else {
   writeFileSync(file, `${wanted}\n`);
   // The UFO sources carry the version too.
   const [fontMajor, fontMinor] = wanted.split(".").map(Number);
