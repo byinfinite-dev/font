@@ -25,6 +25,12 @@ Every family covers 611 languages: 537 written in Latin, 72 in Cyrillic and 2 in
 
 ```sh
 npm install @byinfinite/font
+# or
+bun add @byinfinite/font
+# or
+pnpm add @byinfinite/font
+# or
+yarn add @byinfinite/font
 ```
 
 Need only one family? Install the smaller package instead.
