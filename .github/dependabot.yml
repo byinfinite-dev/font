@@ -18,6 +18,10 @@ updates:
     groups:
       python:
         patterns: ["*"]
+    ignore:
+      # Newer versions conflict with fontbakery 1.1.0 (protobuf)
+      - dependency-name: glyphsets
+        versions: [">1.1.0"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
