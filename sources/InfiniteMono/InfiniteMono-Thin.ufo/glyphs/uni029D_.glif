@@ -8,17 +8,33 @@
   <outline>
     <contour>
       <point x="744" y="1036" type="line"/>
-      <point x="744" y="-99" type="line" smooth="yes"/>
-      <point x="744" y="-259"/>
-      <point x="683" y="-367"/>
-      <point x="592" y="-367" type="curve" smooth="yes"/>
-      <point x="280" y="-367" type="line"/>
-      <point x="280" y="-411" type="line"/>
-      <point x="604" y="-411" type="line" smooth="yes"/>
-      <point x="717" y="-411"/>
-      <point x="792" y="-291"/>
-      <point x="792" y="-111" type="curve" smooth="yes"/>
+      <point x="744" y="-238" type="line"/>
+      <point x="792" y="-238" type="line"/>
       <point x="792" y="1036" type="line"/>
+    </contour>
+    <contour>
+      <point x="744" y="-238" type="line" smooth="yes"/>
+      <point x="744" y="-295"/>
+      <point x="708" y="-367"/>
+      <point x="663" y="-367" type="curve" smooth="yes"/>
+      <point x="628" y="-367"/>
+      <point x="582" y="-310"/>
+      <point x="582" y="-238" type="curve" smooth="yes"/>
+      <point x="582" y="-182"/>
+      <point x="618" y="-110"/>
+      <point x="663" y="-110" type="curve"/>
+      <point x="922" y="-110" type="line"/>
+      <point x="922" y="-66" type="line"/>
+      <point x="663" y="-66" type="line" smooth="yes"/>
+      <point x="606" y="-66"/>
+      <point x="534" y="-142"/>
+      <point x="534" y="-238" type="curve" smooth="yes"/>
+      <point x="534" y="-314"/>
+      <point x="591" y="-411"/>
+      <point x="663" y="-411" type="curve" smooth="yes"/>
+      <point x="720" y="-411"/>
+      <point x="792" y="-335"/>
+      <point x="792" y="-238" type="curve"/>
     </contour>
     <contour>
       <point x="332" y="994" type="line"/>
@@ -39,12 +55,6 @@
       <point x="798" y="1266" type="curve" smooth="yes"/>
       <point x="798" y="1287"/>
       <point x="781" y="1304"/>
-    </contour>
-    <contour>
-      <point x="-212" y="-224" type="line"/>
-      <point x="1412" y="-224" type="line"/>
-      <point x="1412" y="-180" type="line"/>
-      <point x="-212" y="-180" type="line"/>
     </contour>
   </outline>
 </glyph>

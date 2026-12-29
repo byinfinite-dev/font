@@ -39,19 +39,19 @@
       <point x="904" y="521" type="curve"/>
     </contour>
     <contour>
-      <point x="295" y="1124" type="line"/>
-      <point x="431" y="1124" type="line"/>
-      <point x="559" y="1320" type="line"/>
-      <point x="686" y="1124" type="line"/>
-      <point x="823" y="1124" type="line"/>
-      <point x="637" y="1408" type="line"/>
-      <point x="480" y="1408" type="line"/>
+      <point x="329" y="1124" type="line"/>
+      <point x="465" y="1124" type="line"/>
+      <point x="593" y="1320" type="line"/>
+      <point x="720" y="1124" type="line"/>
+      <point x="857" y="1124" type="line"/>
+      <point x="671" y="1408" type="line"/>
+      <point x="514" y="1408" type="line"/>
     </contour>
     <contour>
-      <point x="281" y="1434" type="line"/>
-      <point x="122" y="1434" type="line"/>
-      <point x="289" y="1204" type="line"/>
-      <point x="406" y="1204" type="line"/>
+      <point x="239" y="1510" type="line"/>
+      <point x="80" y="1510" type="line"/>
+      <point x="247" y="1280" type="line"/>
+      <point x="364" y="1280" type="line"/>
     </contour>
   </outline>
 </glyph>

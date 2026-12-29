@@ -33,9 +33,9 @@
     <contour>
       <point x="176" y="120" type="line"/>
       <point x="176" y="-48" type="line" smooth="yes"/>
-      <point x="176" y="-108"/>
-      <point x="179" y="-148"/>
-      <point x="184" y="-148" type="curve"/>
+      <point x="176" y="-103"/>
+      <point x="156" y="-148"/>
+      <point x="132" y="-148" type="curve"/>
       <point x="88" y="-148" type="line"/>
       <point x="88" y="-404" type="line"/>
       <point x="192" y="-404" type="line" smooth="yes"/>

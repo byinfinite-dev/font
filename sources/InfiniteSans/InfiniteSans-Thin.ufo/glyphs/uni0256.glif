@@ -44,12 +44,12 @@
       <point x="1012" y="120" type="line"/>
       <point x="1012" y="-196" type="line" smooth="yes"/>
       <point x="1012" y="-321"/>
-      <point x="1095" y="-404"/>
-      <point x="1220" y="-404" type="curve"/>
+      <point x="1106" y="-404"/>
+      <point x="1201" y="-404" type="curve"/>
       <point x="1200" y="-404" type="line"/>
       <point x="1200" y="-360" type="line"/>
-      <point x="1226" y="-360" type="line"/>
-      <point x="1126" y="-360"/>
+      <point x="1201" y="-360" type="line"/>
+      <point x="1130" y="-360"/>
       <point x="1060" y="-290"/>
       <point x="1060" y="-184" type="curve" smooth="yes"/>
       <point x="1060" y="120" type="line"/>

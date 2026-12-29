@@ -25,14 +25,16 @@
       <point x="577" y="807" type="line"/>
     </contour>
     <contour>
-      <point x="1040" y="80" type="line"/>
-      <point x="1040" y="-100"/>
-      <point x="1120" y="-237"/>
-      <point x="1000" y="-265" type="curve"/>
-      <point x="1000" y="-364" type="line"/>
-      <point x="1180" y="-324"/>
-      <point x="1224" y="-160"/>
-      <point x="1224" y="80" type="curve"/>
+      <point x="1146" y="44" type="line"/>
+      <point x="1176" y="0" type="line"/>
+      <point x="1176" y="-150"/>
+      <point x="1108" y="-274"/>
+      <point x="1026" y="-274" type="curve"/>
+      <point x="1026" y="-404" type="line"/>
+      <point x="1235" y="-404"/>
+      <point x="1348" y="-220"/>
+      <point x="1348" y="0" type="curve"/>
+      <point x="1318" y="44" type="line"/>
     </contour>
     <contour>
       <point x="112" y="0" type="line"/>

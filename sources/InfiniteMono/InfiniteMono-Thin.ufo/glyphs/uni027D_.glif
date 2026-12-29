@@ -26,12 +26,12 @@
       <point x="525" y="120" type="line"/>
       <point x="525" y="-196" type="line" smooth="yes"/>
       <point x="525" y="-321"/>
-      <point x="609" y="-404"/>
-      <point x="733" y="-404" type="curve"/>
+      <point x="620" y="-404"/>
+      <point x="714" y="-404" type="curve"/>
       <point x="713" y="-404" type="line"/>
       <point x="713" y="-360" type="line"/>
-      <point x="739" y="-360" type="line"/>
-      <point x="640" y="-360"/>
+      <point x="714" y="-360" type="line"/>
+      <point x="644" y="-360"/>
       <point x="573" y="-290"/>
       <point x="573" y="-184" type="curve" smooth="yes"/>
       <point x="573" y="120" type="line"/>

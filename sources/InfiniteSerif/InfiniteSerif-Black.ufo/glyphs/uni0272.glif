@@ -45,18 +45,6 @@
       <point x="560" y="120" type="line"/>
     </contour>
     <contour>
-      <point x="153" y="0" type="line"/>
-      <point x="639" y="0" type="line"/>
-      <point x="639" y="60" type="line"/>
-      <point x="584" y="60"/>
-      <point x="560" y="107"/>
-      <point x="560" y="202" type="curve"/>
-      <point x="232" y="202" type="line"/>
-      <point x="232" y="107"/>
-      <point x="208" y="60"/>
-      <point x="153" y="60" type="curve"/>
-    </contour>
-    <contour>
       <point x="857" y="0" type="line"/>
       <point x="1343" y="0" type="line"/>
       <point x="1343" y="60" type="line"/>

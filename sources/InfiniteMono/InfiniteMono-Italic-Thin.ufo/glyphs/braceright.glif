@@ -5,8 +5,8 @@
   <outline>
     <contour>
       <point x="599" y="1503" type="line"/>
-      <point x="593" y="1503" type="line"/>
-      <point x="700" y="1503"/>
+      <point x="598" y="1503" type="line"/>
+      <point x="685" y="1503"/>
       <point x="758" y="1428"/>
       <point x="740" y="1316" type="curve" smooth="yes"/>
       <point x="659" y="834" type="line" smooth="yes"/>

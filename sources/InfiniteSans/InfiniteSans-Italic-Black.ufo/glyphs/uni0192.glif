@@ -29,9 +29,9 @@
     <contour>
       <point x="156" y="120" type="line"/>
       <point x="128" y="-48" type="line" smooth="yes"/>
-      <point x="118" y="-108"/>
-      <point x="115" y="-148"/>
-      <point x="120" y="-148" type="curve"/>
+      <point x="119" y="-103"/>
+      <point x="90" y="-148"/>
+      <point x="64" y="-148" type="curve"/>
       <point x="16" y="-148" type="line"/>
       <point x="-27" y="-404" type="line"/>
       <point x="85" y="-404" type="line" smooth="yes"/>

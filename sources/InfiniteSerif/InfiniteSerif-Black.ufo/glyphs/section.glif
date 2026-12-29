@@ -65,6 +65,8 @@
       <point x="627" y="436"/>
       <point x="599" y="423"/>
       <point x="575" y="413" type="curve"/>
+      <point x="510" y="387" type="line"/>
+      <point x="572" y="233" type="line"/>
       <point x="637" y="259" type="line"/>
       <point x="663" y="269"/>
       <point x="696" y="282"/>
@@ -189,6 +191,8 @@
       <point x="425" y="752"/>
       <point x="453" y="765"/>
       <point x="477" y="775" type="curve"/>
+      <point x="542" y="801" type="line"/>
+      <point x="480" y="955" type="line"/>
       <point x="415" y="929" type="line"/>
       <point x="389" y="919"/>
       <point x="356" y="906"/>

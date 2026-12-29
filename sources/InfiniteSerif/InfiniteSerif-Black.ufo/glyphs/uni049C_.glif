@@ -13,16 +13,17 @@
       <point x="152" y="1424" type="line"/>
     </contour>
     <contour>
-      <point x="508" y="226" type="line"/>
+      <point x="879" y="740" type="line"/>
+      <point x="1058" y="740" type="line"/>
       <point x="1432" y="1424" type="line"/>
-      <point x="1242" y="1424" type="line"/>
-      <point x="508" y="472" type="line"/>
+      <point x="1253" y="1424" type="line"/>
     </contour>
     <contour>
-      <point x="1105" y="0" type="line"/>
+      <point x="1117" y="0" type="line"/>
       <point x="1504" y="0" type="line"/>
-      <point x="976" y="838" type="line"/>
-      <point x="785" y="758" type="line"/>
+      <point x="1189" y="981" type="line"/>
+      <point x="1058" y="740" type="line"/>
+      <point x="879" y="740" type="line"/>
     </contour>
     <contour>
       <point x="1168" y="1348" type="line"/>
@@ -61,10 +62,16 @@
       <point x="78" y="60" type="curve"/>
     </contour>
     <contour>
-      <point x="479" y="256" type="line"/>
-      <point x="649" y="256" type="line"/>
-      <point x="649" y="940" type="line"/>
-      <point x="479" y="940" type="line"/>
+      <point x="637" y="384" type="line"/>
+      <point x="770" y="384" type="line"/>
+      <point x="770" y="1096" type="line"/>
+      <point x="637" y="1096" type="line"/>
+    </contour>
+    <contour>
+      <point x="508" y="664" type="line"/>
+      <point x="960" y="664" type="line"/>
+      <point x="960" y="817" type="line"/>
+      <point x="508" y="817" type="line"/>
     </contour>
   </outline>
 </glyph>

@@ -35,14 +35,14 @@
       <point x="422" y="1014"/>
     </contour>
     <contour>
-      <point x="899" y="921" type="line"/>
+      <point x="898" y="917" type="line"/>
       <point x="1024" y="921"/>
       <point x="1100" y="1022"/>
       <point x="1122" y="1151" type="curve"/>
       <point x="1074" y="1151" type="line"/>
       <point x="1062" y="1080"/>
-      <point x="959" y="965"/>
-      <point x="906" y="965" type="curve"/>
+      <point x="956" y="950"/>
+      <point x="902" y="943" type="curve"/>
     </contour>
     <contour>
       <point x="580" y="1164" type="line"/>

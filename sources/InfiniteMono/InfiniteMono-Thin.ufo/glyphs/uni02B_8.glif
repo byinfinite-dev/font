@@ -7,19 +7,17 @@
       <point x="822" y="1201" type="line"/>
       <point x="535" y="471" type="line" smooth="yes"/>
       <point x="512" y="412"/>
-      <point x="458" y="373"/>
-      <point x="399" y="373" type="curve"/>
-      <point x="420" y="373" type="line"/>
+      <point x="466" y="373"/>
+      <point x="420" y="373" type="curve"/>
       <point x="420" y="335" type="line"/>
-      <point x="410" y="335" type="line"/>
       <point x="480" y="335"/>
       <point x="546" y="382"/>
       <point x="573" y="453" type="curve" smooth="yes"/>
       <point x="867" y="1201" type="line"/>
     </contour>
     <contour>
-      <point x="578" y="578" type="line"/>
-      <point x="586" y="578" type="line"/>
+      <point x="584" y="564" type="line"/>
+      <point x="592" y="565" type="line"/>
       <point x="600" y="566" type="line"/>
       <point x="600" y="636" type="line"/>
       <point x="378" y="1201" type="line"/>

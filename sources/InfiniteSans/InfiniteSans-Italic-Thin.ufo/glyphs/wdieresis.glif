@@ -9,8 +9,8 @@
     <contour>
       <point x="273" y="0" type="line"/>
       <point x="325" y="0" type="line"/>
-      <point x="824" y="1036" type="line"/>
-      <point x="773" y="1036" type="line"/>
+      <point x="823" y="1036" type="line"/>
+      <point x="772" y="1036" type="line"/>
       <point x="312" y="78" type="line"/>
       <point x="172" y="1036" type="line"/>
       <point x="122" y="1036" type="line"/>
@@ -21,7 +21,7 @@
       <point x="1474" y="1036" type="line"/>
       <point x="1423" y="1036" type="line"/>
       <point x="962" y="78" type="line"/>
-      <point x="822" y="1036" type="line"/>
+      <point x="823" y="1036" type="line"/>
       <point x="772" y="1036" type="line"/>
     </contour>
     <contour>

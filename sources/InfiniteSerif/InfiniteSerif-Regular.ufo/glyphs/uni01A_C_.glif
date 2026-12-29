@@ -12,8 +12,8 @@
       <point x="884" y="1334" type="line"/>
       <point x="1344" y="1334" type="line"/>
       <point x="1344" y="1424" type="line"/>
-      <point x="240" y="1424" type="line"/>
-      <point x="240" y="1334" type="line"/>
+      <point x="377" y="1424" type="line"/>
+      <point x="377" y="1334" type="line"/>
       <point x="700" y="1334" type="line"/>
     </contour>
     <contour>
@@ -29,15 +29,6 @@
       <point x="582" y="43" type="curve"/>
     </contour>
     <contour>
-      <point x="240" y="1424" type="line"/>
-      <point x="240" y="1204" type="line"/>
-      <point x="288" y="1204" type="line"/>
-      <point x="294" y="1305"/>
-      <point x="385" y="1343"/>
-      <point x="483" y="1343" type="curve"/>
-      <point x="483" y="1424" type="line"/>
-    </contour>
-    <contour>
       <point x="1101" y="1424" type="line"/>
       <point x="1101" y="1343" type="line"/>
       <point x="1199" y="1343"/>
@@ -47,7 +38,7 @@
       <point x="1344" y="1424" type="line"/>
     </contour>
     <contour>
-      <point x="342" y="1424" type="line"/>
+      <point x="437" y="1424" type="line"/>
       <point x="377" y="1424" type="line"/>
       <point x="225" y="1424"/>
       <point x="124" y="1298"/>
@@ -56,7 +47,7 @@
       <point x="293" y="1244"/>
       <point x="349" y="1334"/>
       <point x="432" y="1334" type="curve"/>
-      <point x="342" y="1334" type="line"/>
+      <point x="437" y="1334" type="line"/>
     </contour>
   </outline>
 </glyph>

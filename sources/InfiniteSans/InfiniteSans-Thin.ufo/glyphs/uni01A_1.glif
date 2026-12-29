@@ -35,14 +35,14 @@
       <point x="324" y="1014"/>
     </contour>
     <contour>
-      <point x="833" y="921" type="line"/>
+      <point x="833" y="917" type="line"/>
       <point x="958" y="921"/>
       <point x="1017" y="1022"/>
       <point x="1017" y="1151" type="curve"/>
       <point x="969" y="1151" type="line"/>
       <point x="969" y="1080"/>
-      <point x="885" y="965"/>
-      <point x="833" y="965" type="curve"/>
+      <point x="885" y="950"/>
+      <point x="833" y="943" type="curve"/>
     </contour>
   </outline>
 </glyph>

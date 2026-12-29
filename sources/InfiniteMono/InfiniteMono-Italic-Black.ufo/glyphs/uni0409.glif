@@ -45,13 +45,13 @@
     </contour>
     <contour>
       <point x="850" y="638" type="line"/>
-      <point x="818" y="638" type="line"/>
-      <point x="887" y="638"/>
+      <point x="849" y="638" type="line"/>
+      <point x="892" y="638"/>
       <point x="921" y="556"/>
       <point x="901" y="438" type="curve" smooth="yes"/>
       <point x="882" y="320"/>
-      <point x="820" y="238"/>
-      <point x="751" y="238" type="curve"/>
+      <point x="825" y="238"/>
+      <point x="782" y="238" type="curve"/>
       <point x="783" y="238" type="line"/>
     </contour>
   </outline>
