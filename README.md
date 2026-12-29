@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="documentation/images/hero-dark.png">
-    <img alt="Infinite Sans, Infinite Serif and Infinite Mono" src="documentation/images/hero-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="images/hero-dark.png">
+    <img alt="Infinite Sans, Infinite Serif and Infinite Mono" src="images/hero-light.png">
   </picture>
 </p>
 
@@ -137,29 +137,29 @@ Every file can be imported by path, for example `@byinfinite/font-sans/fonts/inf
 
 ### Infinite Sans
 
-![Large letters set in Infinite Sans](documentation/images/sans.png)
+![Large letters set in Infinite Sans](images/sans.png)
 
 ### Infinite Serif
 
-![A headline and a paragraph set in Infinite Serif](documentation/images/serif.png)
+![A headline and a paragraph set in Infinite Serif](images/serif.png)
 
 ### Infinite Mono
 
-![Source code and a table set in Infinite Mono](documentation/images/mono.png)
+![Source code and a table set in Infinite Mono](images/mono.png)
 
 ### Weights
 
-![The nine weights of all three families](documentation/images/weights.png)
+![The nine weights of all three families](images/weights.png)
 
 ### Languages
 
-![Greetings in many languages](documentation/images/languages.png)
+![Greetings in many languages](images/languages.png)
 
 ### Symbols
 
 Currency signs, arrows, mathematics, keyboard keys and circled numbers are part of every family. Infinite Mono adds box drawing and block characters for terminals.
 
-![A selection of symbols](documentation/images/symbols.png)
+![A selection of symbols](images/symbols.png)
 
 ## OpenType features
 

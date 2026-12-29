@@ -15,7 +15,7 @@ packages:
       - any-glob-to-any-file: ["packages/**", "scripts/**"]
 documentation:
   - changed-files:
-      - any-glob-to-any-file: ["**/*.md", "documentation/**"]
+      - any-glob-to-any-file: ["**/*.md"]
 ci:
   - changed-files:
       - any-glob-to-any-file: ".github/**"
